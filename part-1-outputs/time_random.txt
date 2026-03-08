@@ -1,0 +1,10 @@
+       50.76 real        19.85 user        24.40 sys
+       85.23 real        25.38 user        34.66 sys
+       63.34 real        22.62 user        29.94 sys
+       73.27 real        24.13 user        32.62 sys
+       54.02 real        20.55 user        26.17 sys
+       77.17 real        25.08 user        34.62 sys
+       94.96 real        30.84 user        44.83 sys
+      128.21 real        35.27 user        53.30 sys
+       75.13 real        25.15 user        33.41 sys
+       58.40 real        21.75 user        27.25 sys

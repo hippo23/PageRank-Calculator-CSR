@@ -1,0 +1,10 @@
+       20.99 real         8.13 user        10.08 sys
+       21.56 real         8.28 user        10.45 sys
+       20.94 real         8.13 user        10.13 sys
+       20.62 real         8.06 user         9.97 sys
+       20.77 real         8.11 user        10.05 sys
+       20.53 real         8.04 user         9.93 sys
+       20.54 real         8.05 user         9.93 sys
+       21.02 real         8.20 user        10.17 sys
+       20.57 real         8.05 user         9.95 sys
+       21.80 real         8.40 user        10.65 sys
